@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy</title>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p>This app allows users to sign in using Facebook or Google.</p>
+  <p>We collect basic profile information such as name and email for authentication purposes. Authentication is handled using Supabase.</p>
+  <p>We do not sell or share personal data.</p>
+  <p>If you wish to delete your account or personal data, please contact: falcovdongen@gmail.com</p>
+</body>
+</html>

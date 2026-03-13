@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Data Deletion Instructions</title>
+</head>
+<body>
+  <h1>Data Deletion Instructions</h1>
+  <p>To request deletion of your account and associated data, send an email to falcovdongen@gmail.com.</p>
+  <p>Your account and data will be deleted within 30 days.</p>
+</body>
+</html>
